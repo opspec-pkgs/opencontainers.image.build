@@ -14,6 +14,7 @@ All notable changes will be documented in this file in accordance with
 ### Changed
 
 - Authentication configuration is now provided via `authConfig` (in the same format as dockers config.json) in order to ease usage for docker users.
+- Depend on `docker.config.clean` 1.1.1, which pins the image it runs on.
 
 ## \[1.3.0] - 2024-05-27
 
