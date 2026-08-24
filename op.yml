@@ -51,7 +51,7 @@ outputs:
 run:
   serial:
   - op:
-      ref: github.com/opspec-pkgs/docker.config.clean#1.1.0
+      ref: github.com/opspec-pkgs/docker.config.clean#1.1.1
       inputs:
         dockerConfig: $(authConfig)
       outputs:
